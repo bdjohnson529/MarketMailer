@@ -1,0 +1,39 @@
+name: Market Mailer Weekly Report
+
+on:
+  schedule:
+    - cron: '0 13 * * 1' # Runs every Monday at 1:00 PM UTC (8 AM ET)
+  workflow_dispatch:      # Allows you to run it manually via a button for testing
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true # Important for pushing state changes back
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: Install dependencies
+        run: |
+          pip install yfinance openai sendgrid
+
+      - name: Run MarketMailer
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          SENDGRID_API_KEY: ${{ secrets.SENDGRID_API_KEY }}
+          EMAIL_RECIPIENT: ${{ secrets.EMAIL_RECIPIENT }}
+        run: python main.py
+
+      - name: Commit and Push changes
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add state.json
+          git commit -m "Update investment state [skip ci]" || echo "No changes to commit"
+          git push

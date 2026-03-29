@@ -1,0 +1,57 @@
+{
+  "ticker": "RZLV",
+  "asOfUtc": "2026-03-29",
+  "provider": "anthropic",
+  "model": null,
+  "inputsMissing": [],
+  "filingFetchStatus": "no_10k_10q_found",
+  "latestFilingMeta": {
+    "ticker": "RZLV",
+    "status": "no_10k_10q_found",
+    "updatedAtUtc": "2026-03-29T18:42:41.984190+00:00"
+  },
+  "report": {
+    "moat": "Low",
+    "financial_health": "Fail",
+    "valuation": "Over-valued",
+    "base_case": "Rezolve AI is an early-stage agentic commerce platform with minimal organic revenue ($5.3M), deeply negative operating margins (-513%), and a negative book value. The Reward Loyalty UK acquisition for $230M could materially change the revenue profile if the company achieves its $350M+ 2026 revenue target, but execution risk is extremely high given the company's current financial fragility and lack of audited filings.",
+    "upside_case": "If the Reward Loyalty UK integration succeeds and the company reaches its stated $350M+ 2026 revenue and $500M ARR targets, the stock could re-rate significantly toward analyst targets of $11-15, representing 4-6x upside. The Microsoft partnership and Shoptalk visibility lend credibility to the agentic commerce positioning, and the thesis of agentic commerce powering e-commerce value chain companies directly supports RZLV's core product.",
+    "downside_case": "The company has a current ratio of 0.241, negative book value, $35.5M in debt, and operating cash flow of -$36.5M, creating severe liquidity risk. The $230M acquisition funded in cash raises questions about dilution or additional debt. No 10-K or 10-Q filings are available, limiting transparency. At a price-to-sales of ~180x on organic revenue, any failure to integrate Reward Loyalty or achieve revenue targets could result in catastrophic share price decline.",
+    "action": "AVOID",
+    "reasoning": "Despite strong alignment with the agentic commerce thesis, RZLV's fundamentals are deeply distressed: negative book value, extreme cash burn, a 0.24 current ratio, and a P/S of ~180x on organic revenue. The $230M acquisition is transformative but unproven, and the absence of SEC filings makes independent verification impossible. The risk/reward is unfavorable at current levels.",
+    "evidence": [
+      {
+        "claim": "Revenue is only $5.3M with price-to-sales of ~180x",
+        "source": "financials.revenue, financials.priceToSales"
+      },
+      {
+        "claim": "Operating margins are deeply negative at -513%",
+        "source": "financials.operatingMargins"
+      },
+      {
+        "claim": "Current ratio of 0.241 indicates severe liquidity risk",
+        "source": "financials.currentRatio"
+      },
+      {
+        "claim": "Negative price-to-book of -43.5 indicates negative shareholder equity",
+        "source": "financials.priceToBook"
+      },
+      {
+        "claim": "Acquired Reward Loyalty UK for $230M, targeting $350M+ 2026 revenue",
+        "source": "news: Rezolve AI Buys Reward Loyalty UK for $230M"
+      },
+      {
+        "claim": "No 10-K or 10-Q filings found for independent verification",
+        "source": "latest_filing.meta.status"
+      },
+      {
+        "claim": "Six analysts have a mean price target of $11.25 vs current price of ~$2.39",
+        "source": "estimates.targetMeanPrice, estimates.numberOfAnalystOpinions"
+      },
+      {
+        "claim": "Company showcasing agentic commerce platform at Shoptalk 2026 with Microsoft partnership",
+        "source": "news: Rezolve Ai and Microsoft to Spotlight the Rise of Agentic Commerce"
+      }
+    ]
+  }
+}

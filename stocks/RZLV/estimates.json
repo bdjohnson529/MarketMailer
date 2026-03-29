@@ -1,0 +1,14 @@
+{
+  "ticker": "RZLV",
+  "name": "Rezolve AI PLC",
+  "nextEarningsDate": null,
+  "targetMeanPrice": 11.25,
+  "targetHighPrice": 15.0,
+  "targetLowPrice": 7.0,
+  "recommendationMean": null,
+  "recommendationKey": "none",
+  "numberOfAnalystOpinions": 6,
+  "earningsGrowth": null,
+  "revenueGrowth": 4.255,
+  "recentPriceTargets": []
+}
